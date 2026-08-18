@@ -1,0 +1,17 @@
+# loger_v0.1 
+# by Alexander Protsenko
+# создаём файл с датой и временем в названии 
+
+from datetime import datetime  #библиотека для работы с датой и временем
+
+print("start")
+ts 	= 	datetime.now().strftime("%Y.%m.%d_%H.%M.%S")
+
+f_name="logs/log_"+ts+".csv" #формируем название файла с текущей датой и временем
+f=open(f_name, "a")     #создаём файл для записи данных
+
+f.write(f_name+";")
+f.write(f_name+"\n")
+f.write(f_name+";")
+f.write(f_name+"\n")
+f.close()               #закрываем файл
